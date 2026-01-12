@@ -1,0 +1,40 @@
+<h2 class="text-center my-3">Employees</h2>
+
+
+<div class="card">
+
+    <div class="card-header">
+        <p class="fs-6">Overview</p>
+    </div>
+
+    <div class="card-body">
+        <table class="table table-hover">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>FirstName</th>
+                    <th>LastName</th>
+                    <th>Phone</th>
+                    <th>Email</th>
+                    <th>Position</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr *ngFor="let employee of employees">
+                    <td>{{ employee.id }}</td>
+                    <td>{{ employee.firstName }}</td>
+                    <td>{{ employee.lastName }}</td>
+                    <td>{{ employee.phone }}</td>
+                    <td>{{ employee.email }}</td>
+                    <td>{{ employee.position }}</td>
+                    <td>
+                        <button class="btn btn-sm btn-danger m-1" (click)="deleteEmployee(employee.id)">Delete</button>
+                        <button class="btn btn-sm btn-primary m-1" (click)="editEmployee(employee.id)">Edit</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</div>

@@ -1,0 +1,5 @@
+export const environment = {
+
+    isProduction: false,
+    apiUrl: 'https://localhost:7221/api'
+}
